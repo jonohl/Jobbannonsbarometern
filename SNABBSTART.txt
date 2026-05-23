@@ -1,0 +1,20 @@
+SNABBSTART — så här gör du:
+
+1. Packa upp arbetsmarknadsbarometern.zip
+2. Kopiera din BEFINTLIGA data/ssyk_hierarchy.json (som du skapade när
+   du körde fetch_ssyk_taxonomy.py) in i den nya mappens data/-katalog.
+   Du har den redan från tidigare steg — det här är samma fil.
+3. Följ DEPLOY.md för att publicera
+
+Mappen ska sluta se ut så här:
+
+    arbetsmarknadsbarometern/
+    ├── app.py
+    ├── requirements.txt
+    ├── README.md
+    ├── DEPLOY.md
+    └── data/
+        ├── historik_kvartal.parquet   (medföljer zip)
+        └── ssyk_hierarchy.json        (lägg till från ditt tidigare arbete)
+
+Sen är du klar.
